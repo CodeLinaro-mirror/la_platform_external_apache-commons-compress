@@ -1,3 +1,19 @@
+name: "apache-commons-compress"
+description:
+    "Apache Commons Compress defines an API for working with compression and "
+    "archive formats. These include bzip2, gzip, pack200, LZMA, XZ, Snappy, "
+    "traditional Unix Compress, DEFLATE, DEFLATE64, LZ4, Brotli, Zstandard and "
+    "ar, cpio, jar, tar, zip, dump, 7z, arj."
+
 third_party {
+homepage: "https://commons.apache.org/compress/"
+  identifier {
+    type: "Git"
+    value: "https://github.com/apache/commons-compress"
+    version: "b95d5cde4c68640f886e3c6802384fae47408a37"
+    closest_version: "1.18"
+  }
+  version: "1.18"
+  last_upgrade_date { year: 2018 month: 8 day: 13 }
   license_type: NOTICE
 }
